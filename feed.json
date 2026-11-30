@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-11-24T12:51:04Z",
+  "generated_at": "2026-11-30T20:53:22Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "e979d35"
+    "revision": "867ad67"
   },
   "categories": [
     {
@@ -1255,13 +1255,13 @@
       "lifecycle": "private",
       "platform_verification": "not-verified",
       "platform": "Zapier",
-      "version": "1.1.0",
+      "version": "1.1.3",
       "runtime": "Private app access",
-      "last_verified": "2026-10-21",
+      "last_verified": "2026-11-30",
       "verification": {
         "package": "not-applicable",
-        "connection": "not-tested",
-        "note": "Private app access is required. Module/action definitions and output schemas reviewed in source on 2026-10-21; deployed account access and live workflow execution were not tested. No public marketplace listing is verified. Version 1.1.0 read from package.json in geonodecom/integration-zapier at main 8d9fa9c on 2026-11-24; only the version was rechecked.",
+        "connection": "passed",
+        "note": "Private app access is required. On 2026-11-30 version 1.1.3 ran in Zapier against the live API with a Geonode account. Extract URLs in Batch accepted two URLs and dropped a blank row, and Find Job by ID listed and found jobs from its Job ID dropdown. Version 1.1.3 read from package.json in geonodecom/integration-zapier at main on 2026-11-30. No public marketplace listing yet; the public review submission is in progress.",
         "evidence": []
       },
       "capabilities": {
