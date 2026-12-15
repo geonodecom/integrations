@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-15T18:59:19Z",
+  "generated_at": "2026-12-15T19:26:35Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "0a4703b"
+    "revision": "1ded461"
   },
   "categories": [
     {
@@ -351,6 +351,88 @@
           }
         ]
       }
+    },
+    {
+      "schema_version": 1,
+      "id": "claude",
+      "slug": "claude",
+      "name": "Claude plugin",
+      "category": "ai-agents",
+      "summary": "Web data skills and the Geonode MCP server for Claude and Claude Code.",
+      "seo_title": "Geonode Claude Plugin — Web Scraping for Claude and Claude Code",
+      "description": "Add Geonode to Claude and Claude Code with one plugin. It connects the hosted Geonode MCP server and adds skills to save pages as Markdown, extract CSV or JSON datasets and answer research questions with citations. Sign in with your Geonode account; no API key to copy.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "Claude plugin directory",
+      "version": null,
+      "runtime": "Claude, Claude Code",
+      "last_verified": "2026-12-15",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "not-tested",
+        "note": "Plugin geonode 1.0.5 from geonodecom/skills; its Claude plugin directory page opened on 2026-12-15. The plugin runs no local code and connects only to https://mcp.geonode.com/mcp. Authenticated execution was not re-tested in this review.",
+        "evidence": [
+          "https://claude.ai/plugins/id/74461409-f717-4fb7-8d22-58a654b46df9%40anthropic-plugin-directory",
+          "https://github.com/geonodecom/skills/blob/main/.claude-plugin/plugin.json"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Save a web page as clean Markdown with its source URL.",
+          "Turn pages into a CSV or JSON dataset.",
+          "Answer a question from web sources, with citations.",
+          "Use the Geonode MCP server tools after signing in with a Geonode account."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "oauth",
+          "anonymous-extract"
+        ],
+        "oauth_status": "supported",
+        "note": "Sign in with your Geonode account when Claude asks. Before sign-in only limited anonymous page extraction works."
+      },
+      "installation": {
+        "command": null,
+        "status": "documented",
+        "note": "In Claude Code run /plugin marketplace add geonodecom/skills, then /plugin install geonode@geonode. In Claude, add Geonode from the plugin directory."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/claude",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/connect-with-geonode-account",
+        "source": "https://github.com/geonodecom/skills",
+        "source_visibility": "public",
+        "package": null,
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Save an article for later",
+          "description": "Ask Claude to save a page as Markdown with its source URL."
+        },
+        {
+          "title": "Build a dataset from pages",
+          "description": "Extract names, prices and other fields from a list of URLs into CSV or JSON."
+        }
+      ],
+      "prerequisites": [
+        "Claude or Claude Code.",
+        "A Geonode account; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "Only page extraction works.",
+          "answer": "You are not signed in yet. In Claude Code run /mcp, select plugin:geonode:geonode and choose Authenticate."
+        }
+      ],
+      "related": [
+        "mcp",
+        "cli"
+      ],
+      "logo": "assets/claude.svg",
+      "guide": null
     },
     {
       "schema_version": 1,
