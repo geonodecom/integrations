@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-15T19:26:35Z",
+  "generated_at": "2026-12-16T13:53:45Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "1ded461"
+    "revision": "7a38862"
   },
   "categories": [
     {
@@ -1063,9 +1063,9 @@
       "slug": "integration-n8n",
       "name": "n8n",
       "category": "automation",
-      "summary": "Web search and content collection for self-hosted n8n.",
+      "summary": "Web search and content collection for n8n Cloud and self-hosted n8n.",
       "seo_title": "Geonode for n8n — Web Scraping & Workflow Automation",
-      "description": "Bring web data into self-hosted n8n agents and workflows with Geonode’s community node. Extract pages, crawl sites, discover URLs, search the web and run batches. Use extraction and crawl completion triggers to continue your own AI processing, research or record-update steps.",
+      "description": "Bring web data into n8n agents and workflows with Geonode’s node, verified by n8n. Extract pages, crawl sites, discover URLs, search the web and run batches. Use extraction and crawl completion triggers to continue your own AI processing, research or record-update steps.",
       "lifecycle": "published",
       "platform_verification": "verified",
       "platform": "n8n Cloud and self-hosted n8n",
