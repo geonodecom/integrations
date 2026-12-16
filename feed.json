@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-16T13:53:45Z",
+  "generated_at": "2026-12-16T17:07:21Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "7a38862"
+    "revision": "7aa5df8"
   },
   "categories": [
     {
@@ -432,6 +432,87 @@
         "cli"
       ],
       "logo": "assets/claude.svg",
+      "guide": null
+    },
+    {
+      "schema_version": 1,
+      "id": "gemini-cli",
+      "slug": "gemini-cli",
+      "name": "Gemini CLI extension",
+      "category": "ai-agents",
+      "summary": "Web search and content collection for Gemini CLI through the Geonode MCP server.",
+      "seo_title": "Geonode Gemini CLI Extension, Web Scraping for Gemini CLI",
+      "description": "Add Geonode to Gemini CLI with one extension. It connects the hosted Geonode MCP server so Gemini can extract pages, discover URLs, crawl sites, run batches and search the web. Without a key, limited page extraction works; add a Geonode API key for every tool.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "Gemini CLI extensions",
+      "version": null,
+      "runtime": "Gemini CLI",
+      "last_verified": "2026-12-16",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "passed",
+        "note": "Extension geonode 1.0.0 from geonodecom/gemini-extension. Validated with gemini extensions validate on Gemini CLI 0.74.0 and installed from GitHub in a clean environment. The extension runs no local code and connects only to https://mcp.geonode.com/mcp. Model tool use was tested through Antigravity CLI, which runs the same Gemini models.",
+        "evidence": [
+          "https://github.com/geonodecom/gemini-extension",
+          "https://github.com/geonodecom/gemini-extension/blob/main/gemini-extension.json"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Extract a web page as Markdown or HTML, with or without an API key.",
+          "Search the web, map a site's URLs, crawl a site and run batches with an API key.",
+          "Check usage statistics for your Geonode account."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "api-key",
+          "anonymous-extract"
+        ],
+        "oauth_status": "planned",
+        "note": "Gemini CLI asks for the Geonode API key during installation and stores it in the system keychain. Leave it empty for limited anonymous page extraction."
+      },
+      "installation": {
+        "command": "gemini extensions install https://github.com/geonodecom/gemini-extension",
+        "status": "package-verified",
+        "note": "Add or change the key later with gemini extensions config geonode."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/gemini-cli",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview",
+        "source": "https://github.com/geonodecom/gemini-extension",
+        "source_visibility": "public",
+        "package": null,
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Read a page from the terminal",
+          "description": "Ask Gemini CLI to fetch a page and summarize what is on it."
+        },
+        {
+          "title": "Map and crawl documentation",
+          "description": "List a site's URLs or crawl a section and work with the pages in your session."
+        }
+      ],
+      "prerequisites": [
+        "Gemini CLI, signed in.",
+        "Optional: a Geonode API key; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "A tool returns FORBIDDEN and asks for an API key.",
+          "answer": "The tool needs a key. Run gemini extensions config geonode, enter your key and start a new session."
+        }
+      ],
+      "related": [
+        "mcp",
+        "claude"
+      ],
+      "logo": "assets/gemini-cli.svg",
       "guide": null
     },
     {
