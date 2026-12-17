@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-17T09:47:33Z",
+  "generated_at": "2026-12-17T18:24:44Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "1f68d75"
+    "revision": "2701b3a"
   },
   "categories": [
     {
@@ -517,6 +517,88 @@
       ],
       "logo": "assets/gemini-cli.svg",
       "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/gemini-cli.svg?v=5512ac47",
+      "guide": null
+    },
+    {
+      "schema_version": 1,
+      "id": "cline",
+      "slug": "cline",
+      "name": "Cline",
+      "category": "ai-agents",
+      "summary": "Web search and content collection for Cline through the Geonode MCP server.",
+      "seo_title": "Geonode for Cline, Web Scraping MCP Server for Cline",
+      "description": "Connect Cline to the hosted Geonode MCP server with one command or one settings entry. Cline can then extract pages, discover URLs, crawl sites, run batches and search the web. Without a key, limited page extraction works; add a Geonode API key for every tool.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "Cline MCP servers",
+      "version": null,
+      "runtime": "Cline (VS Code, JetBrains, CLI)",
+      "last_verified": "2026-12-17",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "passed",
+        "note": "Added with cline mcp add on Cline CLI 3.0.77 in a clean home. Cline lists all 16 Geonode tools to the model and sends the key in the X-Api-Key header. Cline does not expand ${VAR} placeholders in headers, so the guide asks for the key itself. Model tool use was tested with gpt-5.4-mini through Cline, which chose Geonode for search, map, batch and statistics, and for page extraction when the prompt names Geonode.",
+        "evidence": [
+          "https://docs.geonode.com/docs/scraper-api/guides/mcp/13_cline",
+          "https://github.com/geonodecom/mcp/blob/main/llms-install.md"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Extract a web page as Markdown or HTML, with or without an API key.",
+          "Search the web, map a site's URLs, crawl a site and run batches with an API key.",
+          "Check usage statistics for your Geonode account."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "api-key",
+          "anonymous-extract"
+        ],
+        "oauth_status": "planned",
+        "note": "The API key goes in the X-Api-Key header of the server entry. Leave the header out for limited anonymous page extraction."
+      },
+      "installation": {
+        "command": "cline mcp add geonode https://mcp.geonode.com/mcp --transport http --header \"X-Api-Key: YOUR_API_KEY\" --yes",
+        "status": "package-verified",
+        "note": "In the VS Code or JetBrains extension, add the server under Configure MCP Servers."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/cline",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/13_cline",
+        "source": "https://github.com/geonodecom/mcp",
+        "source_visibility": "public",
+        "package": null,
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Read documentation while coding",
+          "description": "Ask Cline to use Geonode to read a page and use what is on it in your task."
+        },
+        {
+          "title": "Map and crawl a site",
+          "description": "List a site's URLs or crawl a section and work with the pages in your task."
+        }
+      ],
+      "prerequisites": [
+        "Cline with a model provider connected.",
+        "Optional: a Geonode API key; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "A tool returns Invalid API key.",
+          "answer": "The header holds a wrong key or a placeholder such as ${GEONODE_API_KEY}. Write the key itself into the X-Api-Key header and start a new task."
+        }
+      ],
+      "related": [
+        "mcp",
+        "gemini-cli"
+      ],
+      "logo": "assets/cline.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/cline.svg?v=7808c15b",
       "guide": null
     },
     {
