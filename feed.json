@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-16T17:07:21Z",
+  "generated_at": "2026-12-17T09:47:33Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "7aa5df8"
+    "revision": "1f68d75"
   },
   "categories": [
     {
@@ -200,6 +200,7 @@
         "cli"
       ],
       "logo": null,
+      "logo_url": null,
       "guide": {
         "intro": "Call the Geonode Scraper API directly from any HTTP client. Use this route when your language has no dedicated SDK or you want to control the request and response handling yourself.",
         "sections": [
@@ -314,6 +315,7 @@
         "langchain"
       ],
       "logo": "assets/mcp.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/mcp.svg?v=752c0649",
       "guide": {
         "intro": "Connect a compatible AI assistant to Geonode over remote Streamable HTTP. The assistant discovers tools through MCP and calls them on your behalf; you do not need to install a Python SDK for this hosted connection.",
         "sections": [
@@ -432,6 +434,7 @@
         "cli"
       ],
       "logo": "assets/claude.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/claude.svg?v=12b5732a",
       "guide": null
     },
     {
@@ -513,6 +516,7 @@
         "claude"
       ],
       "logo": "assets/gemini-cli.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/gemini-cli.svg?v=5512ac47",
       "guide": null
     },
     {
@@ -599,6 +603,7 @@
         "mcp"
       ],
       "logo": null,
+      "logo_url": null,
       "guide": {
         "intro": "gscraper is the Geonode command-line interface. Use it for one-off extraction, shell scripts, batches and crawls without writing an application.",
         "sections": [
@@ -727,6 +732,7 @@
         "langchain"
       ],
       "logo": "assets/python.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/python.svg?v=41b314be",
       "guide": {
         "intro": "Use the Python SDK when your application needs typed requests and responses for the Geonode Scraper API. The client sends your API key and uses the production endpoint by default.",
         "sections": [
@@ -850,6 +856,7 @@
         "n8n"
       ],
       "logo": "assets/typescript.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/typescript.svg?v=3cd8a9c2",
       "guide": {
         "intro": "Build server-side JavaScript or TypeScript workflows with the Geonode Scraper API. The SDK uses Node's built-in fetch and provides typed API clients and request models.",
         "sections": [
@@ -968,6 +975,7 @@
         "mcp"
       ],
       "logo": "assets/langchain.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/langchain.svg?v=3eb400d3",
       "guide": {
         "intro": "Add Geonode web extraction to LangChain through native tools. Start with a direct tool call to check your API connection, then pass the same tools to your agent.",
         "sections": [
@@ -1096,6 +1104,7 @@
         "python"
       ],
       "logo": "assets/crewai.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/crewai.svg?v=8bd92650",
       "guide": {
         "intro": "Add Geonode web extraction to CrewAI through native tools. Start with a direct tool call to check your API connection, then pass the same tools to your agent.",
         "sections": [
@@ -1231,6 +1240,7 @@
         "api"
       ],
       "logo": "assets/n8n.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/n8n.svg?v=b44a39b9",
       "guide": {
         "intro": "Add extraction to an n8n workflow with the Geonode Scraper API node, or start a workflow when an extraction or crawl finishes with Geonode Scraper API Trigger.",
         "sections": [
@@ -1355,6 +1365,7 @@
         "api"
       ],
       "logo": "assets/make.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/make.svg?v=e274df05",
       "guide": {
         "intro": "Use Geonode’s private Make.com app to turn website URLs into content for your scenario. Its source defines 15 modules for extraction, batches, crawls, URL discovery and usage. Request access before searching for it in Make.",
         "sections": [
@@ -1493,6 +1504,7 @@
         "api"
       ],
       "logo": "assets/zapier.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/zapier.svg?v=27609bad",
       "guide": {
         "intro": "Connect web content to a Zap with Geonode’s private app: four actions, a job lookup and a completion trigger. Request a private invitation before configuring your first Zap.",
         "sections": [
@@ -1556,7 +1568,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/go.svg"
+      "logo": "assets/go.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/go.svg?v=33e31a3d"
     },
     {
       "id": "java",
@@ -1582,7 +1595,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/java.svg"
+      "logo": "assets/java.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/java.svg?v=05342820"
     },
     {
       "id": "rust",
@@ -1608,7 +1622,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/rust.svg"
+      "logo": "assets/rust.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/rust.svg?v=fb4ca7ef"
     },
     {
       "id": "ruby",
@@ -1634,7 +1649,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/ruby.svg"
+      "logo": "assets/ruby.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/ruby.svg?v=2b0b2bad"
     },
     {
       "id": "php",
@@ -1660,7 +1676,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/php.svg"
+      "logo": "assets/php.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/php.svg?v=73160274"
     },
     {
       "id": "dotnet",
@@ -1686,7 +1703,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/dotnet.svg"
+      "logo": "assets/dotnet.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/dotnet.svg?v=9c3a414c"
     },
     {
       "id": "llamaindex",
@@ -1712,7 +1730,8 @@
         "label": "Start with the Geonode Python SDK",
         "url": "https://docs.geonode.com/docs/scraper-api/developer-guides/python-sdk"
       },
-      "logo": "assets/llamaindex.svg"
+      "logo": "assets/llamaindex.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/llamaindex.svg?v=3cf3cfd6"
     },
     {
       "id": "openai-agents",
@@ -1738,7 +1757,8 @@
         "label": "Start with the Geonode Python SDK",
         "url": "https://docs.geonode.com/docs/scraper-api/developer-guides/python-sdk"
       },
-      "logo": "assets/openai-agents.svg"
+      "logo": "assets/openai-agents.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/openai-agents.svg?v=f39ff343"
     },
     {
       "id": "vercel-ai-sdk",
@@ -1781,7 +1801,8 @@
           "https://vercel.com/marketplace"
         ]
       },
-      "logo": "assets/vercel-ai-sdk.svg"
+      "logo": "assets/vercel-ai-sdk.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/vercel-ai-sdk.svg?v=075b9d22"
     },
     {
       "id": "mastra",
@@ -1807,7 +1828,8 @@
         "label": "Geonode TypeScript SDK guide",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/mastra.svg"
+      "logo": "assets/mastra.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/mastra.svg?v=7df73d1b"
     },
     {
       "id": "dify",
@@ -1833,7 +1855,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/dify.svg"
+      "logo": "assets/dify.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/dify.svg?v=fd63fb9c"
     },
     {
       "id": "coze",
@@ -1859,7 +1882,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/coze.svg"
+      "logo": "assets/coze.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/coze.svg?v=e8943625"
     },
     {
       "id": "pipedream",
@@ -1885,7 +1909,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/pipedream.svg"
+      "logo": "assets/pipedream.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/pipedream.svg?v=ed55ae7f"
     },
     {
       "id": "google-sheets",
@@ -1911,7 +1936,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/google-sheets.svg"
+      "logo": "assets/google-sheets.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/google-sheets.svg?v=2f15c51e"
     },
     {
       "id": "airbyte",
@@ -1937,7 +1963,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/airbyte.svg"
+      "logo": "assets/airbyte.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/airbyte.svg?v=3f4bcf0e"
     },
     {
       "id": "snowflake",
@@ -1963,7 +1990,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/snowflake.svg"
+      "logo": "assets/snowflake.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/snowflake.svg?v=ffba0ab5"
     },
     {
       "id": "bigquery",
@@ -1989,7 +2017,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/bigquery.svg"
+      "logo": "assets/bigquery.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/bigquery.svg?v=a26f6aaf"
     },
     {
       "id": "s3",
@@ -2015,7 +2044,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/s3.svg"
+      "logo": "assets/s3.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/s3.svg?v=ffc80af1"
     },
     {
       "id": "postman",
@@ -2041,7 +2071,8 @@
         "label": "Use the Geonode REST API today",
         "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
       },
-      "logo": "assets/postman.svg"
+      "logo": "assets/postman.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/postman.svg?v=8bed37bf"
     }
   ]
 }

@@ -538,6 +538,17 @@
             }
           ]
         },
+        "logo_url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https://raw\\.githubusercontent\\.com/geonodecom/integrations/main/assets/[a-z0-9-]+\\.svg\\?v=[0-9a-f]{8}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
         "guide": {
           "anyOf": [
             {
@@ -573,6 +584,7 @@
         "troubleshooting",
         "related",
         "logo",
+        "logo_url",
         "guide"
       ],
       "additionalProperties": true
@@ -675,7 +687,8 @@
         "outcome",
         "considerations",
         "current_path",
-        "logo"
+        "logo",
+        "logo_url"
       ],
       "properties": {
         "id": {
@@ -763,6 +776,17 @@
             {
               "type": "string",
               "pattern": "^assets/[a-z0-9-]+\\.svg$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "logo_url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https://raw\\.githubusercontent\\.com/geonodecom/integrations/main/assets/[a-z0-9-]+\\.svg\\?v=[0-9a-f]{8}$"
             },
             {
               "type": "null"
