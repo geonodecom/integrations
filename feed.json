@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-18T11:26:28Z",
+  "generated_at": "2026-12-18T11:44:58Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "4164655"
+    "revision": "1509f0b"
   },
   "categories": [
     {
@@ -484,7 +484,7 @@
       },
       "links": {
         "website": "https://geonode.com/integrations/gemini-cli",
-        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/11_gemini-cli",
         "source": "https://github.com/geonodecom/gemini-extension",
         "source_visibility": "public",
         "package": null,
