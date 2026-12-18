@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-17T18:24:44Z",
+  "generated_at": "2026-12-18T11:26:28Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "2701b3a"
+    "revision": "4164655"
   },
   "categories": [
     {
@@ -599,6 +599,92 @@
       ],
       "logo": "assets/cline.svg",
       "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/cline.svg?v=7808c15b",
+      "guide": null
+    },
+    {
+      "schema_version": 1,
+      "id": "antigravity",
+      "slug": "antigravity",
+      "name": "Antigravity plugin",
+      "category": "ai-agents",
+      "summary": "Web search and content collection for Google Antigravity through the Geonode MCP server.",
+      "seo_title": "Geonode Antigravity Plugin, Web Scraping for Google Antigravity",
+      "description": "Add Geonode to the Antigravity app, CLI and IDE with one plugin. It connects the hosted Geonode MCP server so Antigravity can extract pages, discover URLs, crawl sites, run batches and search the web. Without signing in, limited page extraction works; sign in with your Geonode account for every tool.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "Antigravity plugins",
+      "version": null,
+      "runtime": "Antigravity",
+      "last_verified": "2026-12-18",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "passed",
+        "note": "Plugin geonode 1.0.0 from geonodecom/antigravity-plugin. Validated with agy plugin validate --strict on agy 1.5.32 and installed in a clean profile, and from GitHub in a clean profile, where the geonode_geonode server lists 16 tools and keyless extraction answers. Sign-in through /mcp > Authenticate passed end to end on 2026-12-18, map answered with the stored token, and the connection appears as Google Antigravity under Connected apps. The plugin runs no local code and connects only to https://mcp.geonode.com/mcp.",
+        "evidence": [
+          "https://github.com/geonodecom/antigravity-plugin",
+          "https://github.com/geonodecom/antigravity-plugin/blob/main/plugin.json"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Extract a web page as Markdown or HTML, with or without signing in.",
+          "Search the web, map a site's URLs, crawl a site and run batches after signing in with a Geonode account.",
+          "Check usage statistics for your Geonode account."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "oauth",
+          "anonymous-extract"
+        ],
+        "oauth_status": "supported",
+        "note": "Sign in with a Geonode account from /plugin or /mcp in the CLI, or from Customizations in the app. Each connection has its own monthly cap under Settings > Connected apps."
+      },
+      "installation": {
+        "command": "agy plugin install https://github.com/geonodecom/antigravity-plugin",
+        "status": "package-verified",
+        "note": "Run the same command again to update, or agy plugin uninstall geonode to remove."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/antigravity",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview",
+        "source": "https://github.com/geonodecom/antigravity-plugin",
+        "source_visibility": "public",
+        "package": null,
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Read a page while you code",
+          "description": "Ask Antigravity to fetch a page and summarize what is on it."
+        },
+        {
+          "title": "Map and crawl documentation",
+          "description": "List a site's URLs or crawl a section and work with the pages in your session."
+        }
+      ],
+      "prerequisites": [
+        "Antigravity app, IDE or CLI, signed in.",
+        "Optional: a Geonode account; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "A tool returns FORBIDDEN and asks for an API key.",
+          "answer": "The tool needs a Geonode account. Sign in from /plugin in the CLI or Customizations in the app; no API key is needed."
+        },
+        {
+          "question": "Antigravity answers with its own web search.",
+          "answer": "Mention Geonode in the request, for example \"Use Geonode to search the web for...\"."
+        }
+      ],
+      "related": [
+        "mcp",
+        "gemini-cli"
+      ],
+      "logo": "assets/antigravity.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/antigravity.svg?v=0eaac63e",
       "guide": null
     },
     {
