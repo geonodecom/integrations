@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-18T11:50:50Z",
+  "generated_at": "2026-12-18T11:58:44Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "f0243e3"
+    "revision": "94ba570"
   },
   "categories": [
     {
@@ -685,6 +685,92 @@
       ],
       "logo": "assets/antigravity.svg",
       "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/antigravity.svg?v=0eaac63e",
+      "guide": null
+    },
+    {
+      "schema_version": 1,
+      "id": "openclaw",
+      "slug": "openclaw",
+      "name": "OpenClaw plugin",
+      "category": "ai-agents",
+      "summary": "Web search and content collection for OpenClaw through the Geonode MCP server, with skills for common web tasks.",
+      "seo_title": "Geonode OpenClaw Plugin, Web Scraping and Search for OpenClaw",
+      "description": "Install the Geonode plugin from ClawHub with one command. It connects the hosted Geonode MCP server and adds skills to save a page as Markdown, extract a CSV or JSON dataset and research a question with citations. Without a key, limited page extraction works; add your Geonode API key for search, map, crawl and batch.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "ClawHub",
+      "version": null,
+      "runtime": "OpenClaw",
+      "last_verified": "2026-12-18",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "passed",
+        "note": "Plugin @geonode/geonode installed from ClawHub into a clean OpenClaw 2026.12.14; the Geonode MCP server lists 16 tools and keyless extraction answers. After openclaw mcp add with the X-Api-Key header, a GPT model called Geonode search and extract through the plugin. ClawHub security scan Clean.",
+        "evidence": [
+          "https://clawhub.ai/geonode/plugins/geonode",
+          "https://docs.geonode.com/docs/scraper-api/guides/mcp/15_openclaw"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Extract a web page as Markdown or HTML, with or without an API key.",
+          "Search the web, map a site's URLs, crawl a site and run batches with a Geonode API key.",
+          "Skills that save a page as Markdown, extract a CSV or JSON dataset and research a question with citations."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "api-key",
+          "anonymous-extract"
+        ],
+        "oauth_status": "not-supported",
+        "note": "OpenClaw does not read the key from the plugin, so add it with openclaw mcp add geonode and the X-Api-Key header; that entry replaces the plugin's keyless connection."
+      },
+      "installation": {
+        "command": "openclaw plugins install @geonode/geonode",
+        "status": "package-verified",
+        "note": "Restart the OpenClaw gateway after adding the API key."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/openclaw",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/15_openclaw",
+        "source": "https://github.com/geonodecom/agent-skills",
+        "source_visibility": "public",
+        "package": "https://clawhub.ai/geonode/plugins/geonode",
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Save an article for later",
+          "description": "Ask OpenClaw to save a page as Markdown with its source URL."
+        },
+        {
+          "title": "Research with citations",
+          "description": "Ask a question and get an answer that cites the pages Geonode read."
+        }
+      ],
+      "prerequisites": [
+        "OpenClaw with a running gateway.",
+        "Optional: a Geonode API key; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "A tool returns FORBIDDEN and asks for an API key.",
+          "answer": "Add your key with openclaw mcp add geonode --url https://mcp.geonode.com/mcp --transport streamable-http --header 'X-Api-Key=${GEONODE_API_KEY}', then restart the gateway."
+        },
+        {
+          "question": "OpenClaw answers with its own web search.",
+          "answer": "Mention Geonode in the request, for example \"Use Geonode to search the web for...\"."
+        }
+      ],
+      "related": [
+        "mcp",
+        "skills"
+      ],
+      "logo": "assets/openclaw.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/openclaw.svg?v=466920da",
       "guide": null
     },
     {
