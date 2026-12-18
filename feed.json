@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-18T11:58:44Z",
+  "generated_at": "2026-12-18T18:50:04Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "94ba570"
+    "revision": "b410fc1"
   },
   "categories": [
     {
@@ -567,7 +567,7 @@
       "links": {
         "website": "https://geonode.com/integrations/cline",
         "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/13_cline",
-        "source": "https://github.com/geonodecom/mcp",
+        "source": "https://github.com/geonodecom/mcp/blob/main/llms-install.md",
         "source_visibility": "public",
         "package": null,
         "changelog": null,
