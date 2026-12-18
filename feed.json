@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-18T11:44:58Z",
+  "generated_at": "2026-12-18T11:50:50Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "1509f0b"
+    "revision": "f0243e3"
   },
   "categories": [
     {
@@ -648,7 +648,7 @@
       },
       "links": {
         "website": "https://geonode.com/integrations/antigravity",
-        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/12_antigravity",
         "source": "https://github.com/geonodecom/antigravity-plugin",
         "source_visibility": "public",
         "package": null,
