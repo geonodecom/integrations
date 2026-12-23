@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-18T18:50:04Z",
+  "generated_at": "2026-12-23T14:36:38Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "b410fc1"
+    "revision": "7bddd59"
   },
   "categories": [
     {
@@ -1795,6 +1795,93 @@
           }
         ]
       }
+    },
+    {
+      "schema_version": 1,
+      "id": "postman",
+      "slug": "postman",
+      "name": "Postman",
+      "category": "api",
+      "summary": "Ready-made Postman collections for the Geonode API and the Geonode MCP server.",
+      "seo_title": "Geonode Postman Collections, Web Scraping API and MCP Server in Postman",
+      "description": "Fork the Geonode workspace on Postman to try every Geonode API request with your key kept in an environment variable. A quick start collection runs the first requests in order, and an MCP collection connects to the hosted Geonode MCP server so you can call its tools from Postman. The Extract a web page tool works without an API key.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "Postman API Network",
+      "version": null,
+      "runtime": "Postman",
+      "last_verified": "2026-12-23",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "passed",
+        "note": "On 2026-12-23 the Geonode API collection was synced with the production OpenAPI spec (28 requests); newman ran the quick start collection with a test key, 7 of 7 requests passed. In Postman the MCP collection connected to https://mcp.geonode.com/mcp, listed the server's tools and extracted a page without a key. Publisher verification was requested on 2026-12-23 and is under Postman review.",
+        "evidence": [
+          "https://www.postman.com/geonodecom/geonode/overview",
+          "https://docs.geonode.com/docs/scraper-api/guides/sdks/postman"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Send every Geonode API request from Postman with the key stored in the Geonode environment.",
+          "Run the quick start collection to check a key and extract a first page.",
+          "Connect to the Geonode MCP server from Postman and call its tools.",
+          "Extract a web page through the MCP collection without an API key."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "api-key",
+          "anonymous-extract"
+        ],
+        "oauth_status": "not-supported",
+        "note": "Put your Geonode API key in the apiKey variable of the Geonode environment; it is sent in the X-Api-Key header. The MCP collection works without a key for page extraction only."
+      },
+      "installation": {
+        "command": null,
+        "status": "documented",
+        "note": "Open the Geonode workspace on Postman, fork a collection and the Geonode environment, then set apiKey. The docs quick start has a Run in Postman button."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/postman",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/sdks/postman",
+        "source": "https://www.postman.com/geonodecom/geonode/overview",
+        "source_visibility": "public",
+        "package": null,
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Try the API before writing code",
+          "description": "Send extract, search, map and crawl requests and inspect the responses."
+        },
+        {
+          "title": "Test MCP tools by hand",
+          "description": "Call the Geonode MCP server's tools from Postman and see their raw output."
+        }
+      ],
+      "prerequisites": [
+        "A Postman account; the free plan works.",
+        "Optional: a Geonode API key; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "Requests return UNAUTHORIZED.",
+          "answer": "Select the Geonode environment and set apiKey to your Geonode API key."
+        },
+        {
+          "question": "In the MCP collection only page extraction works.",
+          "answer": "Set the apiKey collection variable to your Geonode API key, then reconnect."
+        }
+      ],
+      "related": [
+        "api",
+        "mcp"
+      ],
+      "logo": "assets/postman.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/postman.svg?v=8bed37bf",
+      "guide": null
     }
   ],
   "proposed": [
@@ -2300,33 +2387,6 @@
       },
       "logo": "assets/s3.svg",
       "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/s3.svg?v=ffc80af1"
-    },
-    {
-      "id": "postman",
-      "slug": "postman",
-      "name": "Postman",
-      "category": "api",
-      "lifecycle": "planned",
-      "platform": "Postman",
-      "summary": "Explore Geonode requests in a ready-to-use collection.",
-      "description": "A proposed maintained Postman collection for trying Geonode API requests and inspecting responses. The collection would keep authentication in an environment variable and pair examples with the current API reference.",
-      "workflow": [
-        "Create a local environment for your Geonode API key.",
-        "Choose an example request and enter a URL you want to extract.",
-        "Inspect the response and adapt the request for your application's needs."
-      ],
-      "outcome": "A versioned collection with representative requests, error examples and setup guidance.",
-      "considerations": [
-        "No official Geonode Postman collection is offered on this page yet.",
-        "API keys must stay out of shared collections and exported environment files."
-      ],
-      "current_path": {
-        "integration_id": "api",
-        "label": "Use the Geonode REST API today",
-        "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
-      },
-      "logo": "assets/postman.svg",
-      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/postman.svg?v=8bed37bf"
     }
   ]
 }
