@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-24T13:36:03Z",
+  "generated_at": "2026-12-24T14:51:50Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "7a99a1f"
+    "revision": "ec22b9d"
   },
   "categories": [
     {
@@ -1492,9 +1492,9 @@
       "slug": "google-adk",
       "name": "Google ADK",
       "category": "frameworks",
-      "summary": "Geonode web tools for agents built with Google's Agent Development Kit.",
+      "summary": "Give agents built with Google's Agent Development Kit (ADK) live web data: extract pages, crawl and map sites, and search the web through Geonode MCP.",
       "seo_title": "Geonode for Google ADK, Web Scraping and Search Tools for ADK Agents",
-      "description": "Connect agents built with the Agent Development Kit (ADK) to the hosted Geonode MCP server with one toolset. Your agent can extract pages, crawl and map sites, search the web and check its usage. The setup works in Python and TypeScript, with Gemini or other models.",
+      "description": "Connect agents built with the Agent Development Kit (ADK) to the hosted Geonode MCP server with one toolset. Your agent can extract pages, crawl and map sites, search the web and check its usage. The setup works in Python and TypeScript; Python agents can also use other model providers through LiteLLM.",
       "lifecycle": "published",
       "platform_verification": "not-verified",
       "platform": "Agent Development Kit",
@@ -1569,7 +1569,7 @@
         },
         {
           "question": "A tool returns RATE_LIMITED.",
-          "answer": "Your plan's limit on parallel requests was reached. Wait for retry_after and try again, or ask the agent to run one request at a time."
+          "answer": "The free plan runs one tool call at a time. Wait the number of seconds in retry_after_seconds, then try again, or ask the agent to run one request at a time."
         }
       ],
       "related": [
