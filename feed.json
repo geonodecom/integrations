@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-24T13:16:11Z",
+  "generated_at": "2026-12-24T13:36:03Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "10d708b"
+    "revision": "7a99a1f"
   },
   "categories": [
     {
@@ -771,6 +771,91 @@
       ],
       "logo": "assets/openclaw.svg",
       "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/openclaw.svg?v=466920da",
+      "guide": null
+    },
+    {
+      "schema_version": 1,
+      "id": "hermes-agent",
+      "slug": "hermes-agent",
+      "name": "Hermes Agent plugin",
+      "category": "ai-agents",
+      "summary": "Web search and content collection for Hermes Agent through the Geonode MCP server, with skills for common web tasks.",
+      "seo_title": "Geonode for Hermes Agent, Web Scraping MCP Plugin for Hermes",
+      "description": "Install the Geonode plugin from the Hermes plugin catalog with one command. It connects the hosted Geonode MCP server with your Geonode API key and adds skills to save a page as Markdown, extract a CSV or JSON dataset and research a question with citations. Hermes asks before each Geonode call.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "Hermes plugin catalog",
+      "version": null,
+      "runtime": "Hermes Agent",
+      "last_verified": "2026-12-24",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "passed",
+        "note": "Plugin geonode 1.0.0 from geonodecom/hermes-plugin, pinned at 4481fe5 in the Hermes plugin catalog (community tier, merged 2026-12-19). Installed from the public repo on a clean profile with Hermes 1.0.4; all 20 tools connect and extract on example.com returns the page. A wrong key returns Invalid API key.",
+        "evidence": [
+          "https://hermesagent.com/marketplace/geonode",
+          "https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/geonode.yaml",
+          "https://docs.geonode.com/docs/scraper-api/guides/mcp/10_hermes-agent"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Extract a web page as Markdown or HTML, search the web, map a site's URLs, crawl a site and run batches.",
+          "Skills that save a page as Markdown, extract a CSV or JSON dataset and research a question with citations."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "api-key"
+        ],
+        "oauth_status": "not-supported",
+        "note": "The plugin reads the key from GEONODE_API_KEY in the Hermes profile and sends it in the X-Api-Key header, so keyless access is not available through it."
+      },
+      "installation": {
+        "command": "hermes plugins install geonode",
+        "status": "package-verified",
+        "note": "Then run hermes plugins enable geonode and hermes config set GEONODE_API_KEY your-key."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/hermes-agent",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/10_hermes-agent",
+        "source": "https://github.com/geonodecom/hermes-plugin",
+        "source_visibility": "public",
+        "package": "https://hermesagent.com/marketplace/geonode",
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Save a page as Markdown",
+          "description": "Ask Hermes to save a page as Markdown with its source URL."
+        },
+        {
+          "title": "Research with citations",
+          "description": "Ask a question and get an answer that cites the pages Geonode read."
+        }
+      ],
+      "prerequisites": [
+        "Hermes Agent 1.0.4 or later.",
+        "A Geonode API key; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "The first message after starting Hermes has no Geonode tools.",
+          "answer": "The server takes a few seconds to connect. Wait a moment and start a new session."
+        },
+        {
+          "question": "Hermes logs that GEONODE_API_KEY is not set.",
+          "answer": "Run hermes config set GEONODE_API_KEY your-key in the profile you chat from, then restart Hermes."
+        }
+      ],
+      "related": [
+        "mcp",
+        "openclaw"
+      ],
+      "logo": "assets/hermes-agent.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/hermes-agent.svg?v=02d43c0a",
       "guide": null
     },
     {
