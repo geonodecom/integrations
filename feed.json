@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-23T14:36:38Z",
+  "generated_at": "2026-12-24T13:16:11Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "7bddd59"
+    "revision": "10d708b"
   },
   "categories": [
     {
@@ -1400,6 +1400,101 @@
           }
         ]
       }
+    },
+    {
+      "schema_version": 1,
+      "id": "google-adk",
+      "slug": "google-adk",
+      "name": "Google ADK",
+      "category": "frameworks",
+      "summary": "Geonode web tools for agents built with Google's Agent Development Kit.",
+      "seo_title": "Geonode for Google ADK, Web Scraping and Search Tools for ADK Agents",
+      "description": "Connect agents built with the Agent Development Kit (ADK) to the hosted Geonode MCP server with one toolset. Your agent can extract pages, crawl and map sites, search the web and check its usage. The setup works in Python and TypeScript, with Gemini or other models.",
+      "lifecycle": "published",
+      "platform_verification": "not-verified",
+      "platform": "Agent Development Kit",
+      "version": null,
+      "runtime": "Python 3.11+ or Node.js",
+      "last_verified": "2026-12-24",
+      "verification": {
+        "package": "not-applicable",
+        "connection": "passed",
+        "note": "On 2026-12-24 the Python recipe ran from a clean install of its pinned requirements (google-adk 2.17.1) against https://mcp.geonode.com/mcp with Gemini (gemini-flash-lite-latest, gemini-3-flash-preview) and with an OpenAI model through LiteLLM. It listed the tools, extracted a page and returned UNAUTHORIZED for a wrong key. The TypeScript sample (@google/adk 2.7.0) chose extract, search, map and statistics for matching prompts. A page for the ADK integrations catalog was submitted to google/adk-docs and is under review.",
+        "evidence": [
+          "https://docs.geonode.com/docs/scraper-api/guides/mcp/10_code-recipes#google-adk",
+          "https://github.com/geonodecom/mcp/tree/main/examples/google-adk",
+          "https://github.com/google/adk-docs/pull/2832"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Give an ADK agent every Geonode MCP tool through one McpToolset.",
+          "Extract a web page as Markdown or HTML, with JavaScript rendering when needed.",
+          "Crawl and map websites, search the web and follow long jobs to completion.",
+          "Check usage statistics for the API key.",
+          "Extract a web page without an API key."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "api-key",
+          "anonymous-extract"
+        ],
+        "oauth_status": "not-supported",
+        "note": "Send your Geonode API key in the X-Api-Key header of the MCP toolset and keep it in an environment variable. Without a key only page extraction works."
+      },
+      "installation": {
+        "command": null,
+        "status": "documented",
+        "note": "Install Google's packages, then add the Geonode toolset from the docs. Python uses pip install \"google-adk[mcp]\"; TypeScript uses @google/adk and @modelcontextprotocol/sdk."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/google-adk",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/10_code-recipes#google-adk",
+        "source": "https://github.com/geonodecom/mcp/tree/main/examples/google-adk",
+        "source_visibility": "public",
+        "package": null,
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Ground answers in live pages",
+          "description": "Let an ADK agent read the pages a question is about before it answers."
+        },
+        {
+          "title": "Research across a site",
+          "description": "Map a site, pick the relevant URLs and extract them in one agent run."
+        }
+      ],
+      "prerequisites": [
+        "Python 3.11+ with google-adk, or Node.js with @google/adk.",
+        "A model API key, for example a free Gemini key from Google AI Studio.",
+        "Optional: a Geonode API key; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "Every tool returns UNAUTHORIZED.",
+          "answer": "Check the X-Api-Key header in the MCP toolset; the key is wrong or revoked."
+        },
+        {
+          "question": "Only page extraction works.",
+          "answer": "The toolset has no API key. Add the X-Api-Key header with your Geonode key."
+        },
+        {
+          "question": "A tool returns RATE_LIMITED.",
+          "answer": "Your plan's limit on parallel requests was reached. Wait for retry_after and try again, or ask the agent to run one request at a time."
+        }
+      ],
+      "related": [
+        "mcp",
+        "python",
+        "typescript"
+      ],
+      "logo": "assets/google-adk.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/google-adk.svg?v=fa357cd9",
+      "guide": null
     },
     {
       "schema_version": 1,
