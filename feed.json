@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-30T14:52:05Z",
+  "generated_at": "2026-12-30T15:02:45Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "e3e11b6"
+    "revision": "256cab9"
   },
   "categories": [
     {
@@ -1983,6 +1983,93 @@
     },
     {
       "schema_version": 1,
+      "id": "dify",
+      "slug": "dify",
+      "name": "Dify",
+      "category": "automation",
+      "summary": "Web extraction, crawling and search for Dify agents and workflows, verified by Dify.",
+      "seo_title": "Geonode Dify Plugin, Web Scraping and Search for Dify Agents",
+      "description": "Install the Geonode plugin from the Dify Marketplace and add your API key once. Dify agents and workflows can then extract pages as Markdown or HTML, map and crawl sites, run batches and search the web, with each Geonode step as its own workflow node whose errors your workflow can handle.",
+      "lifecycle": "published",
+      "platform_verification": "verified",
+      "platform": "Dify Marketplace",
+      "version": null,
+      "runtime": "Dify Cloud, or self-hosted Dify 1.9.0+",
+      "last_verified": "2026-12-30",
+      "verification": {
+        "package": "verified",
+        "connection": "passed",
+        "note": "Merged into langgenius/dify-plugins on 2026-12-30 after Dify's pre-check and governance checks passed and a maintainer approved; the Marketplace lists geonodecom/geonode 0.1.0 with the Verified by Dify badge. Before submission, on 2026-12-28, the package ran in self-hosted Dify 1.21.1 against the production API: every tool returned data in a workflow node, bad input failed the node with Geonode's message, and an agent picked the right tool for 5 web tasks and none for 3 unrelated prompts, 2 runs each. On 2026-12-30 the Marketplace package installed on Dify Cloud, an extract node returned the page, a bad URL failed the node with Geonode's message, and an agent answered from extract.",
+        "evidence": [
+          "https://marketplace.dify.ai/plugin/geonodecom/geonode",
+          "https://github.com/langgenius/dify-plugins/pull/4622",
+          "https://docs.geonode.com/docs/scraper-api/guides/mcp/16_dify"
+        ]
+      },
+      "capabilities": {
+        "confirmed": [
+          "Extract a web page as Markdown or HTML, synchronously or as a background job.",
+          "Map a site's URLs, crawl a site and run batch extractions as background jobs.",
+          "Search the web and read job status, results and usage statistics.",
+          "Cancel a running crawl or batch."
+        ],
+        "planned": []
+      },
+      "auth": {
+        "supported": [
+          "api-key"
+        ],
+        "oauth_status": "not-supported",
+        "note": "Dify stores the key as a secret credential of the plugin and checks it with a free statistics request before saving. Usage is charged to your Geonode plan."
+      },
+      "installation": {
+        "command": null,
+        "status": "package-verified",
+        "note": "In Dify, open Plugins, search the Marketplace for Geonode and click Install."
+      },
+      "links": {
+        "website": "https://geonode.com/integrations/dify",
+        "docs": "https://docs.geonode.com/docs/scraper-api/guides/mcp/16_dify",
+        "source": "https://github.com/geonodecom/integration-dify",
+        "source_visibility": "public",
+        "package": "https://marketplace.dify.ai/plugin/geonodecom/geonode",
+        "changelog": null,
+        "support": "https://geonode.com/contact"
+      },
+      "use_cases": [
+        {
+          "title": "Answer from a live page",
+          "description": "Extract a URL in a workflow node and pass the Markdown to an LLM node, so the answer comes from the page and not the model's memory."
+        },
+        {
+          "title": "Research agent",
+          "description": "Give a Dify agent the Geonode tools so it searches the web, reads the results and answers with sources."
+        }
+      ],
+      "prerequisites": [
+        "Dify Cloud or self-hosted Dify 1.9.0 or later.",
+        "A Geonode API key; the free plan works for a first try."
+      ],
+      "troubleshooting": [
+        {
+          "question": "A node fails with \"Geonode did not answer in time\".",
+          "answer": "Slow pages can take longer than Dify allows for one call. Set processing_mode to async and read the result with the job tool."
+        },
+        {
+          "question": "An object input such as proxy is ignored.",
+          "answer": "Dify drops object inputs that are not valid JSON before the call. Send an object, for example {\"country\":\"US\"}."
+        }
+      ],
+      "related": [
+        "mcp",
+        "n8n"
+      ],
+      "logo": "assets/dify.svg",
+      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/dify.svg?v=fd63fb9c",
+      "guide": null
+    },
+    {
+      "schema_version": 1,
       "id": "postman",
       "slug": "postman",
       "name": "Postman",
@@ -2356,33 +2443,6 @@
       },
       "logo": "assets/mastra.svg",
       "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/mastra.svg?v=7df73d1b"
-    },
-    {
-      "id": "dify",
-      "slug": "dify",
-      "name": "Dify",
-      "category": "automation",
-      "lifecycle": "planned",
-      "platform": "Dify",
-      "summary": "Add fresh web content to a visual AI workflow.",
-      "description": "A proposed Geonode connector for Dify workflows. It would provide an explicit extraction step before summarization or knowledge processing, rather than relying on a model to guess page contents.",
-      "workflow": [
-        "Accept a URL as workflow input.",
-        "Extract the page through a configured Geonode connection.",
-        "Send the returned text to the next processing or answer-generation step."
-      ],
-      "outcome": "A visual workflow that separates web retrieval from model reasoning.",
-      "considerations": [
-        "This proposal has no published Geonode connector or confirmed marketplace listing.",
-        "Connection permissions, delivery limits and retry behavior need validation before a release."
-      ],
-      "current_path": {
-        "integration_id": "api",
-        "label": "Use the Geonode REST API today",
-        "url": "https://docs.geonode.com/docs/scraper-api/v1/reference"
-      },
-      "logo": "assets/dify.svg",
-      "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/dify.svg?v=fd63fb9c"
     },
     {
       "id": "coze",
