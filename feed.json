@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-30T14:11:39Z",
+  "generated_at": "2026-12-30T14:25:22Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "4ef0d65"
+    "revision": "a9a7464"
   },
   "categories": [
     {
@@ -1943,13 +1943,13 @@
       "logo": "assets/zapier.svg",
       "logo_url": "https://raw.githubusercontent.com/geonodecom/integrations/main/assets/zapier.svg?v=27609bad",
       "guide": {
-        "intro": "Connect web content to a Zap with Geonode’s private app: four actions, a job lookup and a completion trigger. Request a private invitation before configuring your first Zap.",
+        "intro": "Connect web content to a Zap with Geonode’s app in the Zapier app directory: four actions, a job lookup and a completion trigger.",
         "sections": [
           {
             "title": "Extract your first page in Zapier",
             "steps": [
-              "Request and accept the private app invitation in the Zapier account you will use.",
-              "Create a Geonode API key, then connect the app with that key and base URL https://scraper.geonode.io.",
+              "In the Zapier editor, add a step and search for Geonode.",
+              "Create a Geonode API key, then connect the app with that key. Leave the base URL at its default.",
               "Choose Extract URL, enter https://example.com, use synchronous processing and select Markdown output.",
               "Test the action and map Markdown (data__markdown) and URL (metadata__url) into your next step.",
               "Test the complete Zap before enabling it. The connection test checks authentication; returned page content checks the extraction."
@@ -1958,7 +1958,7 @@
           {
             "title": "Choose an action or trigger",
             "paragraphs": [
-              "Extract URL retrieves a page. Batch Scrape URLs processes a list. Crawl Site follows links within depth and page limits. Map URLs discovers links under a site.",
+              "Extract URL retrieves a page. Extract URLs in Batch processes a list. Crawl Site follows links within depth and page limits. Map URLs discovers links under a site.",
               "Find Job by ID retrieves background status/results. Job Completed is a REST-hook trigger for extraction, batch or crawl completion. Keep the submitted job ID and wait for a terminal result before consuming content."
             ]
           },
@@ -1972,7 +1972,7 @@
           {
             "title": "Availability and connection choices",
             "paragraphs": [
-              "There is no verified public marketplace installation link. Source definitions have been reviewed, but deployed account access and live Zap execution were not tested.",
+              "The app is listed in the Zapier app directory at https://zapier.com/apps/geonode/integrations, currently as a Beta app.",
               "This app provides native Zapier actions. For a compatible AI assistant use Geonode’s separate MCP server; web search is not an action in this Zapier source."
             ]
           }
