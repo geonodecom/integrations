@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-24T14:51:50Z",
+  "generated_at": "2026-12-30T14:11:39Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "ec22b9d"
+    "revision": "4ef0d65"
   },
   "categories": [
     {
@@ -1862,17 +1862,20 @@
       "summary": "Collect web content and continue your Zap when jobs finish.",
       "seo_title": "Geonode for Zapier — Web Scraping & Data Extraction",
       "description": "Bring web content into Zapier with Geonode’s app. Extract pages, discover URLs, crawl sites and run batches, then continue your Zap when a job completes. Pass results to your AI or business-app steps for research, summaries and record updates.",
-      "lifecycle": "private",
+      "lifecycle": "published",
       "platform_verification": "not-verified",
       "platform": "Zapier",
       "version": null,
-      "runtime": "Private app access",
-      "last_verified": "2026-11-30",
+      "runtime": "Zapier",
+      "last_verified": "2026-12-30",
       "verification": {
         "package": "not-applicable",
         "connection": "passed",
-        "note": "Private app access is required. On 2026-11-30 version 1.1.3 ran in Zapier against the live API with a Geonode account. Extract URLs in Batch accepted two URLs and dropped a blank row, and Find Job by ID listed and found jobs from its Job ID dropdown. Version 1.1.3 read from package.json in geonodecom/integration-zapier at main on 2026-11-30. No public marketplace listing yet; the public review submission is in progress.",
-        "evidence": []
+        "note": "Checked 2026-12-30. Zapier approved the app for its App Directory; the developer dashboard shows it as Public and Beta, and zapier.com/apps/geonode/integrations opens without an invitation. Version 2.0.0 is the promoted version; 1.1.3 is deprecating. On 2026-12-30 an Extract URL step on 2.0.0 ran in Zapier against the live API with a Geonode account and returned the page HTML. Version 2.0.0 read from package.json in geonodecom/integration-zapier at main on 2026-12-30.",
+        "evidence": [
+          "https://zapier.com/apps/geonode/integrations",
+          "https://github.com/geonodecom/integration-zapier/blob/main/CHANGELOG.md"
+        ]
       },
       "capabilities": {
         "confirmed": [
@@ -1892,15 +1895,15 @@
       },
       "installation": {
         "command": null,
-        "status": "private",
-        "note": "Request a private Zapier app invitation from Geonode. Accept it, connect with your Geonode API key, then test Extract URL with Markdown output before enabling the Zap."
+        "status": "documented",
+        "note": "In the Zapier editor, add a step, search for Geonode and connect it with your Geonode API key. Test Extract URL with Markdown output before turning on the Zap."
       },
       "links": {
         "website": "https://geonode.com/integrations/integration-zapier",
         "docs": "https://docs.geonode.com/docs/scraper-api",
         "source": "https://github.com/geonodecom/integration-zapier",
         "source_visibility": "public",
-        "package": null,
+        "package": "https://zapier.com/apps/geonode/integrations",
         "changelog": null,
         "support": "https://geonode.com/contact"
       },
@@ -1919,7 +1922,7 @@
         }
       ],
       "prerequisites": [
-        "Private app access",
+        "A Zapier account",
         "A Geonode API key and an active plan for authenticated requests."
       ],
       "troubleshooting": [
