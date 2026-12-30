@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_at": "2026-12-30T14:25:22Z",
+  "generated_at": "2026-12-30T14:52:05Z",
   "source": {
     "repository": "geonodecom/geonode-integrations-management",
-    "revision": "a9a7464"
+    "revision": "e3e11b6"
   },
   "categories": [
     {
@@ -241,11 +241,11 @@
       "platform": "Streamable HTTP",
       "version": null,
       "runtime": "Compatible remote MCP client",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "not-applicable",
         "connection": "not-tested",
-        "note": "1.0.1 checked on 2026-10-29 at https://mcp.geonode.com/mcp and https://scraper.geonode.io/mcp (health, initialize and keyless tool discovery, 16 tools). The MCP Registry entry is com.geonode/mcp 1.0.1; io.geonode/scraper is deprecated with a pointer to it. Native client tool exposure, automatic selection and authenticated execution remain untested.",
+        "note": "On 2026-12-28 the MCP Registry listed com.geonode/mcp 1.0.3 as latest (published 2026-12-23), matching server.json in geonodecom/mcp, and both endpoints answered initialize and listed 16 tools without a key. 1.0.1 checked on 2026-10-29 at https://mcp.geonode.com/mcp and https://scraper.geonode.io/mcp (health, initialize and keyless tool discovery, 16 tools). The MCP Registry entry is com.geonode/mcp 1.0.1; io.geonode/scraper is deprecated with a pointer to it. Native client tool exposure, automatic selection and authenticated execution remain untested.",
         "evidence": [
           "https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview",
           "https://registry.modelcontextprotocol.io/v0.1/servers/com.geonode%2Fmcp/versions/latest",
@@ -451,14 +451,15 @@
       "platform": "Gemini CLI extensions",
       "version": null,
       "runtime": "Gemini CLI",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "not-applicable",
         "connection": "passed",
-        "note": "Extension geonode 1.0.0 from geonodecom/gemini-extension. Validated with gemini extensions validate on Gemini CLI 0.74.0 and installed from GitHub in a clean environment. The extension runs no local code and connects only to https://mcp.geonode.com/mcp. Model tool use was tested through Antigravity CLI, which runs the same Gemini models.",
+        "note": "Extension geonode 1.0.0 from geonodecom/gemini-extension. Validated with gemini extensions validate on Gemini CLI 0.74.0 and installed from GitHub in a clean environment. The extension runs no local code and connects only to https://mcp.geonode.com/mcp. Model tool use was tested through Antigravity CLI, which runs the same Gemini models. On 2026-12-28 the Gemini CLI extensions gallery feed https://geminicli.com/extensions.json listed @geonodecom/geonode from geonodecom/gemini-extension at version 1.0.0.",
         "evidence": [
           "https://github.com/geonodecom/gemini-extension",
-          "https://github.com/geonodecom/gemini-extension/blob/main/gemini-extension.json"
+          "https://github.com/geonodecom/gemini-extension/blob/main/gemini-extension.json",
+          "https://geminicli.com/extensions.json"
         ]
       },
       "capabilities": {
@@ -701,11 +702,11 @@
       "platform": "ClawHub",
       "version": null,
       "runtime": "OpenClaw",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "not-applicable",
         "connection": "passed",
-        "note": "Plugin @geonode/geonode installed from ClawHub into a clean OpenClaw 2026.12.14; the Geonode MCP server lists 16 tools and keyless extraction answers. After openclaw mcp add with the X-Api-Key header, a GPT model called Geonode search and extract through the plugin. ClawHub security scan Clean.",
+        "note": "Plugin @geonode/geonode installed from ClawHub into a clean OpenClaw 2026.12.14; the Geonode MCP server lists 16 tools and keyless extraction answers. After openclaw mcp add with the X-Api-Key header, a GPT model called Geonode search and extract through the plugin. ClawHub security scan Clean. On 2026-12-28 ClawHub's API listed @geonode/geonode 1.0.3 as latest (published 2026-12-18, changelog \"Link geonode.com instead of the sign-up page\"); 1.0.3 was not installed in this check.",
         "evidence": [
           "https://clawhub.ai/geonode/plugins/geonode",
           "https://docs.geonode.com/docs/scraper-api/guides/mcp/15_openclaw"
@@ -872,14 +873,14 @@
       "platform": "Terminal",
       "version": null,
       "runtime": "Python 3.10+",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "verified",
         "connection": "not-tested",
-        "note": "0.2.3 released on 2026-10-29 from geonodecom/cli by its Publish workflow with trusted publishing; registry metadata, provenance and a clean install were checked signed out. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
+        "note": "0.3.0 released on 2026-11-26 from geonodecom/cli by its Publish workflow with trusted publishing. On 2026-12-28 PyPI listed 0.3.0 as latest with a provenance record, and a clean install of 0.3.0 imported. Its changelog says older pins fail on the extract, crawl, map and search job lists, because the API rejects the removed url and query filters. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
         "evidence": [
-          "https://pypi.org/pypi/geonode-scraper-cli/0.2.3/json",
-          "https://pypi.org/integrity/geonode-scraper-cli/0.2.3/geonode_scraper_cli-0.2.3-py3-none-any.whl/provenance",
+          "https://pypi.org/pypi/geonode-scraper-cli/0.3.0/json",
+          "https://pypi.org/integrity/geonode-scraper-cli/0.3.0/geonode_scraper_cli-0.3.0-py3-none-any.whl/provenance",
           "https://pypi.org/pypi/geonode-scraper-cli/json"
         ]
       },
@@ -1000,14 +1001,14 @@
       "platform": "Python",
       "version": null,
       "runtime": "Python 3.10+",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "verified",
         "connection": "not-tested",
-        "note": "0.6.2 released on 2026-10-29 from geonodecom/sdk-python by its Publish workflow with trusted publishing; registry metadata, provenance and a clean install were checked signed out. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
+        "note": "0.7.0 released on 2026-11-26 from geonodecom/sdk-python by its Publish workflow with trusted publishing. On 2026-12-28 PyPI listed 0.7.0 as latest with a provenance record, and a clean install of 0.7.0 imported. Its changelog says older pins fail on the extract, crawl, map and search job lists, because the API rejects the removed url and query filters. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
         "evidence": [
-          "https://pypi.org/pypi/geonode-scraper-sdk/0.6.2/json",
-          "https://pypi.org/integrity/geonode-scraper-sdk/0.6.2/geonode_scraper_sdk-0.6.2-py3-none-any.whl/provenance",
+          "https://pypi.org/pypi/geonode-scraper-sdk/0.7.0/json",
+          "https://pypi.org/integrity/geonode-scraper-sdk/0.7.0/geonode_scraper_sdk-0.7.0-py3-none-any.whl/provenance",
           "https://pypi.org/pypi/geonode-scraper-sdk/json"
         ]
       },
@@ -1124,14 +1125,14 @@
       "platform": "TypeScript",
       "version": null,
       "runtime": "Node.js 18+",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "verified",
         "connection": "not-tested",
-        "note": "0.6.2 released on 2026-10-29 from geonodecom/sdk-typescript by its Publish workflow with trusted publishing; registry metadata, provenance and a clean install were checked signed out. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
+        "note": "0.7.0 released on 2026-11-26 from geonodecom/sdk-typescript by its Publish workflow with trusted publishing. On 2026-12-28 npm listed 0.7.0 as latest with a provenance attestation, and a clean install of 0.7.0 imported as an ES module. Its changelog lists the removed job list filters (url, query), the new endpoints and typed errors. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
         "evidence": [
-          "https://registry.npmjs.org/@geonode_scraper%2fscraper-sdk/0.6.2",
-          "https://registry.npmjs.org/-/npm/v1/attestations/@geonode_scraper%2fscraper-sdk@0.6.2",
+          "https://registry.npmjs.org/@geonode_scraper%2fscraper-sdk/0.7.0",
+          "https://registry.npmjs.org/-/npm/v1/attestations/@geonode_scraper%2fscraper-sdk@0.7.0",
           "https://registry.npmjs.org/@geonode_scraper%2fscraper-sdk"
         ]
       },
@@ -1242,14 +1243,14 @@
       "platform": "LangChain",
       "version": null,
       "runtime": "Python 3.10+",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "verified",
         "connection": "not-tested",
-        "note": "0.4.3 released on 2026-10-29 from geonodecom/integration-langchain by its Publish workflow with trusted publishing; registry metadata, provenance and a clean install were checked signed out. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
+        "note": "0.5.0 released on 2026-11-26 from geonodecom/integration-langchain by its Publish workflow with trusted publishing. On 2026-12-28 PyPI listed 0.5.0 as latest with a provenance record, and a clean install of 0.5.0 imported. Its changelog says older pins fail on the extract, crawl, map and search job lists, because the API rejects the removed url and query filters. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
         "evidence": [
-          "https://pypi.org/pypi/geonode-scraper-langchain/0.4.3/json",
-          "https://pypi.org/integrity/geonode-scraper-langchain/0.4.3/geonode_scraper_langchain-0.4.3-py3-none-any.whl/provenance",
+          "https://pypi.org/pypi/geonode-scraper-langchain/0.5.0/json",
+          "https://pypi.org/integrity/geonode-scraper-langchain/0.5.0/geonode_scraper_langchain-0.5.0-py3-none-any.whl/provenance",
           "https://pypi.org/pypi/geonode-scraper-langchain/json"
         ]
       },
@@ -1371,14 +1372,14 @@
       "platform": "CrewAI",
       "version": null,
       "runtime": "Python 3.10–3.13",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "verified",
         "connection": "not-tested",
-        "note": "0.4.3 released on 2026-10-29 from geonodecom/integration-crewai by its Publish workflow with trusted publishing; registry metadata, provenance and a clean install were checked signed out. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
+        "note": "0.5.0 released on 2026-11-26 from geonodecom/integration-crewai by its Publish workflow with trusted publishing. On 2026-12-28 PyPI listed 0.5.0 as latest with a provenance record, and a clean install of 0.5.0 imported. Its changelog says older pins fail on the extract, crawl, map and search job lists, because the API rejects the removed url and query filters. Package publication and local imports verified. Authenticated extraction has not been tested in this review. Capability descriptions reviewed against repository source on 2026-10-21; no new authenticated execution test.",
         "evidence": [
-          "https://pypi.org/pypi/geonode-scraper-crewai/0.4.3/json",
-          "https://pypi.org/integrity/geonode-scraper-crewai/0.4.3/geonode_scraper_crewai-0.4.3-py3-none-any.whl/provenance",
+          "https://pypi.org/pypi/geonode-scraper-crewai/0.5.0/json",
+          "https://pypi.org/integrity/geonode-scraper-crewai/0.5.0/geonode_scraper_crewai-0.5.0-py3-none-any.whl/provenance",
           "https://pypi.org/pypi/geonode-scraper-crewai/json"
         ]
       },
@@ -1595,13 +1596,14 @@
       "platform": "n8n Cloud and self-hosted n8n",
       "version": null,
       "runtime": "n8n Cloud, or self-hosted n8n 1.85+ · Node.js 20.15+",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-28",
       "verification": {
         "package": "verified",
         "connection": "passed",
-        "note": "Checked 2026-12-11: n8n's public community node catalog (api.n8n.io/api/community-nodes, filter packageName=n8n-nodes-scraperapi) lists both nodes, scraperApi and scraperApiTrigger, at npm version 0.5.1 with isPublished true and isOfficialNode true; the entries were created on 2026-12-09 and published on 2026-12-10. The n8n Creator Portal shows the package as V0.5.1 LIVE. The catalog holds only official and n8n-verified nodes; popular unverified packages are absent from it. On 2026-12-11 the nodes panel of a new n8n Cloud trial instance, searched for Geono, showed Geonode Scraper API with n8n's verified badge (the Trigger entry, Starts the workflow when the Geonode Scraper API delivers a webhook event), so the node is available on n8n Cloud. The same day Map, Discover URLs on https://example.com ran in that instance with a Geonode API key credential: success true, a job id, one link, 4120 ms. Extract, Run Extraction (sync) on the same URL also ran: HTTP status 200, HTML returned, 1 token charged, 1002 ms; with Output Formats set to Markdown it returned Markdown, HTTP status 200, 1 token charged, 1078 ms. The other operations were not run on Cloud. Earlier evidence: 0.3.2 was released on 2026-11-08 from geonodecom/integration-n8n by its Publish workflow with trusted publishing and passed n8n's community package scan; on 2026-11-01 the published 0.3.0 ran in self-hosted n8n 2.45.7 and 1.85.0, where Extract (sync, and async with waiting) and Statistics succeeded against the live API. The editor shows Geonode Scraper API; node and credential identifiers are unchanged. Needs n8n 1.85 or newer. Capability descriptions reviewed against repository source on 2026-10-21.",
+        "note": "Checked 2026-12-28: n8n's public community node catalog lists both nodes, scraperApi and scraperApiTrigger, at npm version 0.5.3 with isPublished true and isOfficialNode true, published on 2026-12-16; npm lists 0.5.3 as latest (uploaded 2026-12-15). 0.5.3 was not run on n8n Cloud in this check. Checked 2026-12-11: n8n's public community node catalog (api.n8n.io/api/community-nodes, filter packageName=n8n-nodes-scraperapi) lists both nodes, scraperApi and scraperApiTrigger, at npm version 0.5.1 with isPublished true and isOfficialNode true; the entries were created on 2026-12-09 and published on 2026-12-10. The n8n Creator Portal shows the package as V0.5.1 LIVE. The catalog holds only official and n8n-verified nodes; popular unverified packages are absent from it. On 2026-12-11 the nodes panel of a new n8n Cloud trial instance, searched for Geono, showed Geonode Scraper API with n8n's verified badge (the Trigger entry, Starts the workflow when the Geonode Scraper API delivers a webhook event), so the node is available on n8n Cloud. The same day Map, Discover URLs on https://example.com ran in that instance with a Geonode API key credential: success true, a job id, one link, 4120 ms. Extract, Run Extraction (sync) on the same URL also ran: HTTP status 200, HTML returned, 1 token charged, 1002 ms; with Output Formats set to Markdown it returned Markdown, HTTP status 200, 1 token charged, 1078 ms. The other operations were not run on Cloud. Earlier evidence: 0.3.2 was released on 2026-11-08 from geonodecom/integration-n8n by its Publish workflow with trusted publishing and passed n8n's community package scan; on 2026-11-01 the published 0.3.0 ran in self-hosted n8n 2.45.7 and 1.85.0, where Extract (sync, and async with waiting) and Statistics succeeded against the live API. The editor shows Geonode Scraper API; node and credential identifiers are unchanged. Needs n8n 1.85 or newer. Capability descriptions reviewed against repository source on 2026-10-21.",
         "evidence": [
           "https://api.n8n.io/api/community-nodes?filters%5BpackageName%5D%5B%24eq%5D=n8n-nodes-scraperapi",
+          "https://registry.npmjs.org/n8n-nodes-scraperapi/0.5.3",
           "https://registry.npmjs.org/n8n-nodes-scraperapi/0.5.1",
           "https://registry.npmjs.org/n8n-nodes-scraperapi/0.3.2",
           "https://registry.npmjs.org/-/npm/v1/attestations/n8n-nodes-scraperapi@0.3.2",
